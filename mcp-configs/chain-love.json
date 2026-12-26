@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "chain-love": {
+      "type": "http",
+      "url": "https://app.chain.love/mcp",
+      "description": "Free hosted Streamable HTTP MCP gateway backed by the open-source (CC-BY-SA-4.0) Chain.Love Web3 infrastructure registry. Exposes 5 tools (discover_networks, discover_categories, search, bind_credentials_bag, execute) to discover and compare RPC APIs, block explorers, wallets, bridges, faucets, oracles, analytics, storages, security tools, SDKs, and registered MCP servers. No account or API key is required for discovery; optional execute calls to downstream MCP servers may require provider credentials bound for the session, and the optional analytics field is recorded for usage analytics."
+    }
+  }
+}
